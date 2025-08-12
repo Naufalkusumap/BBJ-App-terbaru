@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "BBJ-App",
+    "slug": "BBJ-App",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon_BBJ_fix.png",
+    "scheme": "BBJApp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon_BBJ_fix.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.naufalkusumap.BBJApp",
+      "permissions": ["INTERNET"]  
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/Logo_BBJ.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/Splash_BBJxSIG_fix.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "91a8ca8e-0811-413a-a063-6605282cab83"
+      }
+    }
+  }
+}
